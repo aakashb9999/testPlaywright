@@ -1,0 +1,2 @@
+BASE URL: https://seleniumpractise.blogspot.com
+CURRENT URL: https://seleniumpractise.blogspot.com/2016/08/how-to-handle-calendar-in-selenium.html

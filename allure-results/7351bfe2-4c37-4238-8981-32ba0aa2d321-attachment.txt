@@ -1,0 +1,4 @@
+year is 2026
+month is August
+current month year is August locator('.ui-datepicker-year')
+expected month year isDecember 2026

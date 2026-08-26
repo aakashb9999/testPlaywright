@@ -1,0 +1,4 @@
+locator('#tableBody tr').filter({ hasText: 'hayden_stone' }).locator('input')
+locator('#tableBody tr').filter({ hasText: 'hayden_stone' }).locator('input')
+locator('#tableBody tr').filter({ hasText: 'hayden_stone' }).locator('input')
+locator('#tableBody tr').filter({ hasText: 'hayden_stone' }).locator('input')
